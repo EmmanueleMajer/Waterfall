@@ -23,6 +23,16 @@ def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 def validate(root):
     errors=[]
+    # Reject symbolic links before opening files or hashing their contents.
+    # Path.rglob() does not recurse into directory symlinks by default.
+    for path in root.rglob("*"):
+        rel=path.relative_to(root)
+        if any(part in {"__pycache__", ".git"} for part in rel.parts):
+            continue
+        if path.is_symlink():
+            errors.append("symbolic link not permitted: "+rel.as_posix())
+    if errors:
+        return errors,0
     current=files(root)
     for name in REQUIRED:
         if name not in current: errors.append("missing: "+name)
@@ -59,10 +69,11 @@ def validate(root):
         if {x["requirement_id"] for x in trace}!=ids:errors.append("trace coverage differs")
         for row in trace:
             target=(root/row["evidence_path"]).resolve()
-            if not target.is_relative_to(root.resolve()) or not target.is_file():errors.append("trace evidence missing")
+            valid_evidence=target.is_relative_to(root.resolve()) and target.is_file()
+            if not valid_evidence:errors.append("trace evidence missing or outside repository")
             if row["test_id"].replace("-","_") not in tests:errors.append("trace test absent")
             if row["status"] not in STATUS:errors.append("invalid trace status")
-            if row["status"]=="ACEITO" and target.is_file() and not re.search(r"^test_"+re.escape(row["test_id"].replace("-","_"))+r"_[^\n]+[.][.][.] ok$", target.read_text(encoding="utf-8"),re.M):errors.append("accepted trace missing test result")
+            if row["status"]=="ACEITO" and valid_evidence and not re.search(r"^test_"+re.escape(row["test_id"].replace("-","_"))+r"_[^\n]+[.][.][.] ok$", target.read_text(encoding="utf-8"),re.M):errors.append("accepted trace missing test result")
         gates=json.loads((root/"examples/release/gates.json").read_text())
         if [x["id"] for x in gates["gates"]]!=[f"G{i}" for i in range(7)]:errors.append("invalid gate sequence")
         for g in gates["gates"]:
