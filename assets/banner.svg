@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="340" viewBox="0 0 1400 340" role="img" aria-labelledby="t d">
+<title id="t">Waterfall, engenharia com evidências</title><desc id="d">Banner com fluxo de design, desenvolvimento e release</desc>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#101D30"/><stop offset="1" stop-color="#183F45"/></linearGradient></defs>
+<rect width="1400" height="340" rx="26" fill="url(#g)"/><path d="M75 270H400V230H750V190H1090V150H1325" fill="none" stroke="#57CCA8" stroke-width="8" opacity=".8"/>
+<text x="75" y="106" fill="#F5FAFC" font-family="system-ui,sans-serif" font-size="66" font-weight="800" letter-spacing="2">WATERFALL</text>
+<text x="77" y="160" fill="#A4E8D4" font-family="system-ui,sans-serif" font-size="32">ENGENHARIA COM EVIDÊNCIAS</text>
+<text x="80" y="312" fill="#E5F4F4" font-family="system-ui,sans-serif" font-size="22">DESIGN  /  DEV  /  RELEASE</text>
+<circle cx="400" cy="230" r="13" fill="#D9F9EF"/><circle cx="750" cy="190" r="13" fill="#D9F9EF"/><circle cx="1090" cy="150" r="13" fill="#D9F9EF"/></svg>

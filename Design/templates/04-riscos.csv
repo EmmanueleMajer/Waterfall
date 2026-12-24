@@ -1,0 +1,2 @@
+id,ativo,evento,vulnerabilidade,impacto,probabilidade,tratamento,owner,risco_residual,evidencia,status
+RISK-001,[ativo],[evento],[fraqueza],[classe],[classe],[acao],[owner],[classe],[link],PLANEJADO

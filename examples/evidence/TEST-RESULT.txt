@@ -1,0 +1,12 @@
+test_TEST_001_valid (test_telemetry.TelemetryTest.test_TEST_001_valid) ... ok
+test_TEST_002_invalid (test_telemetry.TelemetryTest.test_TEST_002_invalid) ... ok
+test_TEST_003_cli (test_telemetry.TelemetryTest.test_TEST_003_cli) ... ok
+test_TEST_004_bounded (test_telemetry.TelemetryTest.test_TEST_004_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.110s
+
+OK
+
+Runtime: Python 3.12.16
+CLI: {"above_30_c": 1, "average_c": 23.33, "count": 3}

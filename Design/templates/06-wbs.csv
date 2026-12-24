@@ -1,0 +1,2 @@
+id,pacote,depends_on,owner,entrada,saida,criterio,estado
+WBS-001,[entrega],,[owner],[entrada],[saida],[criterio],PLANEJADO

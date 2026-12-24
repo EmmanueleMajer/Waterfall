@@ -1,0 +1,48 @@
+{
+  "project": "PRJ-SYN-001",
+  "scope": "educational candidate only",
+  "gates": [
+    {
+      "id": "G0",
+      "decision": "ACEITO",
+      "evidence": "examples/evidence/TEST-RESULT.txt",
+      "reason": "simulated educational baseline; no production authorization"
+    },
+    {
+      "id": "G1",
+      "decision": "ACEITO",
+      "evidence": "examples/evidence/TEST-RESULT.txt",
+      "reason": "simulated educational baseline; no production authorization"
+    },
+    {
+      "id": "G2",
+      "decision": "ACEITO",
+      "evidence": "examples/evidence/TEST-RESULT.txt",
+      "reason": "simulated educational baseline; no production authorization"
+    },
+    {
+      "id": "G3",
+      "decision": "ACEITO",
+      "evidence": "examples/evidence/TEST-RESULT.txt",
+      "reason": "simulated educational baseline; no production authorization"
+    },
+    {
+      "id": "G4",
+      "decision": "ACEITO",
+      "evidence": "examples/evidence/TEST-RESULT.txt",
+      "reason": "simulated educational baseline; no production authorization"
+    },
+    {
+      "id": "G5",
+      "decision": "BLOQUEADO",
+      "evidence": null,
+      "reason": "no deployment or physical acceptance performed"
+    },
+    {
+      "id": "G6",
+      "decision": "BLOQUEADO",
+      "evidence": null,
+      "reason": "no deployment or physical acceptance performed"
+    }
+  ]
+}
