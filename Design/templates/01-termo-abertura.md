@@ -1,0 +1,11 @@
+# TERMO — [PRJ-ID / revisão / data]
+- Sponsor e owner:
+- Problema, cenário atual, impacto:
+- Objetivo mensurável:
+- Escopo incluído/excluído:
+- Partes interessadas:
+- Restrições (dados, legais, segurança, custo, ambiente):
+- Alternativas (incluindo não fazer):
+- Benefício esperado e critério de sucesso:
+- Riscos e pressupostos:
+- Gate G0: decisão / responsável / data / evidência:

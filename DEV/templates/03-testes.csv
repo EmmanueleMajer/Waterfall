@@ -1,0 +1,2 @@
+test_id,requirement_id,tipo,pre_condicao,esperado,observado,evidencia,status
+TEST-001,REQ-001,unidade,[entrada],[esperado],,,PLANEJADO

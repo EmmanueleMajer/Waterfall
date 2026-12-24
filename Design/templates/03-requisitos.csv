@@ -1,0 +1,2 @@
+id,descricao,tipo,prioridade,criterio_aceite,owner,revisao,status
+REQ-001,[descricao],funcional,alta,[mensuravel],owner,R1,PLANEJADO

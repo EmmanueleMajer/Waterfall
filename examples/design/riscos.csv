@@ -1,0 +1,3 @@
+id,evento,impacto,probabilidade,tratamento,owner,status
+RISK-001,Entrada inválida,moderado,média,Validação estrita e mensagens sanitizadas,lab,MITIGADO
+RISK-002,Uso como proteção real,alto,baixa,Escopo explícito e sem integração com atuadores,lab,ABERTO

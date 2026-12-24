@@ -1,0 +1,5 @@
+requirement_id,design_id,test_id,evidence_path,status
+REQ-001,ADR-001,TEST-001,examples/evidence/TEST-RESULT.txt,ACEITO
+REQ-002,ADR-001,TEST-002,examples/evidence/TEST-RESULT.txt,ACEITO
+REQ-003,ADR-001,TEST-003,examples/evidence/TEST-RESULT.txt,ACEITO
+REQ-004,ADR-001,TEST-004,examples/evidence/TEST-RESULT.txt,ACEITO

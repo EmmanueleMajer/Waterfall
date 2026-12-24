@@ -1,0 +1,5 @@
+id,descricao,tipo,criterio_aceite,owner,revisao,status
+REQ-001,Calcular contagem média e alertas,funcional,3 registros media 23.33 e 1 alerta em exemplo,lab,R1,ACEITO
+REQ-002,Rejeitar entrada inválida,funcional,Cabeçalho e dados inválidos geram exit code 2,lab,R1,ACEITO
+REQ-003,Sem dependências externas,qualidade,CLI e testes rodam com Python stdlib,lab,R1,ACEITO
+REQ-004,Não aceitar lotes ilimitados,qualidade,Mais de 10000 registros é rejeitado,lab,R1,ACEITO

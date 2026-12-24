@@ -1,0 +1,5 @@
+id,pacote,depends_on,owner,saida,criterio,estado
+WBS-001,Definir requisitos,,lab,requisitos.csv,IDs e critérios,ACEITO
+WBS-002,Implementar parser,WBS-001,lab,telemetry.py,REQ-001 a 004,ACEITO
+WBS-003,Testar e evidenciar,WBS-002,lab,TEST-RESULT.txt,testes locais passam,ACEITO
+WBS-004,Implantação física,WBS-003,lab,não aplicável,fora de escopo,BLOQUEADO
