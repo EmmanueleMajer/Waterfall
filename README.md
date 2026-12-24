@@ -55,12 +55,13 @@ Requer Python 3.10+; não instala bibliotecas de terceiros.
 ```bash
 python tools/validate.py
 python -m unittest discover -s examples/tests -v
+python -m unittest discover -s tools/tests -v
 python examples/src/telemetry.py examples/data/measurements.csv
 ```
 
 No Windows, use PowerShell normal dentro da pasta extraída. Se `python` não estiver disponível e o launcher estiver instalado, use `py -3` em seu lugar. Nenhum acesso externo é necessário.
 
-O validador verifica estrutura, links Markdown relativos, manifesto SHA-256, IDs e rastreabilidade do exemplo, resultados e gates. **Ele não certifica o projeto, não verifica normas pagas, não valida ambientes reais, não substitui julgamento técnico.**
+O validador verifica estrutura, links Markdown relativos, manifesto SHA-256, IDs e rastreabilidade do exemplo, resultados e gates. Links simbólicos são recusados antes da leitura e a evidência deve permanecer no repositório. Isso é uma proteção de consistência, não um sandbox para arquivos não confiáveis. **Ele não certifica o projeto, não verifica normas pagas, não valida ambientes reais, não substitui julgamento técnico.**
 
 ## Publicação responsável
 
