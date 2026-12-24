@@ -9,3 +9,5 @@ Start with [the master guide](Design/GUIA-MESTRE.md), [methods](Design/METODOS.m
 This is not a standard or certification. No ISO/IEC text is reproduced. Standards and security frameworks are references to be tailored, not proof of compliance. Do not publish private materials or credentials.
 
 Optional CAD/mechanical organization: [module and fictional documentation example](modules/cad-mecanica/README.md). No production CAD, CNC toolpaths, or approvals are supplied.
+
+[Continuous validation](.github/workflows/validate.yml) runs the same commands on pull requests targeting `main` and pushes to `main`, on a standard Ubuntu 24.04 runner with read-only permissions and without persisted checkout credentials. No release, dependency installation or third-party service is required. Review actual results in [GitHub Actions](https://github.com/EmmanueleMajer/Waterfall/actions); a pending or absent run is not acceptance evidence.
