@@ -26,6 +26,41 @@ class ValidatorBoundaryTest(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertGreater(count, 0)
 
+    def _nested_manifest(self):
+        path = self.root / "examples/evidence/SHA256SUMS.txt"
+        path.write_text("synthetic nested artifact\n", encoding="utf-8")
+        return path
+
+    def _record_nested_manifest(self, path):
+        digest = validator.digest(path)
+        relative = path.relative_to(self.root).as_posix()
+        with (self.root / "SHA256SUMS.txt").open("a", encoding="utf-8") as manifest:
+            manifest.write(f"{digest}  {relative}\n")
+        return relative
+
+    def test_unlisted_nested_manifest_refused(self):
+        self._nested_manifest()
+        errors, _ = validator.validate(self.root)
+        self.assertIn("manifest inventory differs", errors)
+
+    def test_listed_nested_manifest_missing(self):
+        path = self._nested_manifest()
+        self._record_nested_manifest(path)
+        errors, _ = validator.validate(self.root)
+        self.assertEqual(errors, [])
+        path.unlink()
+        errors, _ = validator.validate(self.root)
+        self.assertIn("manifest inventory differs", errors)
+
+    def test_listed_nested_manifest_hash_mismatch(self):
+        path = self._nested_manifest()
+        relative = self._record_nested_manifest(path)
+        errors, _ = validator.validate(self.root)
+        self.assertEqual(errors, [])
+        path.write_text("changed synthetic nested artifact\n", encoding="utf-8")
+        errors, _ = validator.validate(self.root)
+        self.assertIn("hash mismatch: " + relative, errors)
+
     def test_external_file_symlink_refused(self):
         outside = self.outer / "outside.txt"
         outside.write_text("synthetic sentinel", encoding="utf-8")

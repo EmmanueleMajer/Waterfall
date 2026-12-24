@@ -16,7 +16,7 @@ REQUIRED=("README.md","README.en.md","Design/README.md","Design/GUIA-MESTRE.md",
 STATUS={"ACEITO","BLOQUEADO","PLANEJADO","REJEITADO","EM EXECUÇÃO","ACEITO COM CONDIÇÃO"}
 def files(root):
     return {p.relative_to(root).as_posix():p for p in root.rglob("*")
-            if p.is_file() and p.name!="SHA256SUMS.txt"
+            if p.is_file() and p.relative_to(root).as_posix()!="SHA256SUMS.txt"
             and not any(part in {"__pycache__",".git"} for part in p.relative_to(root).parts)
             and not p.name.endswith(".pyc")}
 def digest(p):
