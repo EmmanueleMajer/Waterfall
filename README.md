@@ -64,5 +64,5 @@ O validador verifica estrutura, links Markdown relativos, manifesto SHA-256, IDs
 
 ## Publicação responsável
 
-Não copiar normas proprietárias, segredos, documentos de clientes ou dados pessoais. Licenças de código, documentação e dependências devem ser escolhidas conscientemente antes da publicação. Este pacote contém modelo original e dados sintéticos. Nenhum repositório remoto foi alterado.
+Não copiar normas proprietárias, segredos, documentos de clientes ou dados pessoais. Licenças de código, documentação e dependências devem ser escolhidas conscientemente antes da publicação. Este pacote contém modelo original e dados sintéticos. Este conteúdo foi publicado na branch main do repositório, com o histórico anterior preservado.
 
