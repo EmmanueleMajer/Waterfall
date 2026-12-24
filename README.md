@@ -63,6 +63,12 @@ No Windows, use PowerShell normal dentro da pasta extraída. Se `python` não es
 
 O validador verifica estrutura, links Markdown relativos, manifesto SHA-256, IDs e rastreabilidade do exemplo, resultados e gates. Links simbólicos são recusados antes da leitura e a evidência deve permanecer no repositório. Isso é uma proteção de consistência, não um sandbox para arquivos não confiáveis. **Ele não certifica o projeto, não verifica normas pagas, não valida ambientes reais, não substitui julgamento técnico.**
 
+## Verificação contínua (CI)
+
+O [workflow Waterfall validation](.github/workflows/validate.yml) executa os mesmos comandos de verificação em pull requests direcionados à `main` e em pushes na `main`. Usa o runner padrão Ubuntu 24.04, Python já instalado, permissões somente de leitura e sem credenciais persistidas. Não instala dependências de terceiros, não publica releases e não substitui a homologação de produção.
+
+Confira o resultado efetivo na [aba Actions do projeto](https://github.com/EmmanueleMajer/Waterfall/actions). Uma execução ainda inexistente ou pendente não é evidência de aprovação.
+
 ## Publicação responsável
 
 Não copiar normas proprietárias, segredos, documentos de clientes ou dados pessoais. Licenças de código, documentação e dependências devem ser escolhidas conscientemente antes da publicação. Este pacote contém modelo original e dados sintéticos. Este conteúdo foi publicado na branch main do repositório, com o histórico anterior preservado.
